@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="316" viewBox="0 0 960 316" role="img" aria-labelledby="title desc">
+  <title id="title">Vijay Gadre — Applied AI and Data Science</title>
+  <desc id="desc">An ember-red neural network on a charcoal grid, with a terminal-style nameplate.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#ff6870" stroke-opacity=".12"/></pattern>
+    <radialGradient id="glow"><stop stop-color="#6f1e2c"/><stop offset="1" stop-color="#101017"/></radialGradient>
+    <linearGradient id="edge"><stop stop-color="#ff595e"/><stop offset="1" stop-color="#57202b"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="958" height="314" rx="14" fill="#101017" stroke="#57202b" stroke-width="2"/>
+  <ellipse cx="748" cy="148" rx="208" ry="132" fill="url(#glow)"/>
+  <rect x="14" y="14" width="932" height="250" rx="6" fill="url(#grid)"/>
+  <path d="M26 75V26h50m808 0h50v49M26 216v47h50m808 0h50v-47" fill="none" stroke="url(#edge)" stroke-width="2"/>
+  <g font-family="monospace">
+    <rect x="53" y="54" width="9" height="9" fill="#ff595e"/>
+    <text x="73" y="64" fill="#ff8e92" font-size="19" letter-spacing="3">ENGINEERING PORTFOLIO</text>
+    <text x="50" y="154" fill="#fff2ee" font-size="70" font-weight="bold" letter-spacing="-3">VIJAY GADRE</text>
+    <text x="54" y="204" fill="#e6b9be" font-size="26">Applied AI / Data Science</text>
+    <text x="54" y="242" fill="#f78e93" font-size="17">LLM SYSTEMS · ML · FINANCIAL DATA</text>
+    <path d="M24 272H936" stroke="#57202b"/>
+    <text x="54" y="298" fill="#e6b9be" font-size="16">@VIJAY-GADRE</text>
+  </g>
+  <g stroke="#ff777f" fill="none" transform="translate(755 147)">
+    <circle r="102" stroke-opacity=".4" stroke-dasharray="2 8"/>
+    <circle r="83" stroke-opacity=".42"/>
+    <path d="M-118 0H118M0-117V117" stroke-opacity=".28"/>
+    <path d="M0-72 63-36 63 36 0 72-63 36-63-36Z" stroke-width="2"/>
+    <path d="M0-72 63 36H-63ZM0 72-63-36H63ZM-63-36 63 36M63-36-63 36M0-72V72" stroke-opacity=".6"/>
+    <g fill="#ff777f" stroke="none"><circle cy="-72" r="5"/><circle cx="63" cy="-36" r="5"/><circle cx="63" cy="36" r="5"/><circle cy="72" r="5"/><circle cx="-63" cy="36" r="5"/><circle cx="-63" cy="-36" r="5"/></g>
+    <circle r="18" fill="#29141d"/><circle r="8" fill="#ff777f" stroke="none"/>
+  </g>
+</svg>
