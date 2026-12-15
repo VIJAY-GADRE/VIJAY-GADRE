@@ -1,6 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="316" viewBox="0 0 960 316" role="img" aria-labelledby="title desc">
 <title id="title">Vijay Gadre — Data and AI Engineer</title>
 <desc id="desc">A red, white and midnight-blue comic cover with a geometric spider and web.</desc>
+<style>
+  @keyframes web-draw {
+    from { stroke-dashoffset: 1; opacity: 0; }
+    to { stroke-dashoffset: 0; opacity: .95; }
+  }
+  @keyframes spider-drop {
+    0% { transform: translateY(-185px); }
+    68% { transform: translateY(12px); }
+    84% { transform: translateY(-5px); }
+    100% { transform: translateY(0); }
+  }
+  @keyframes cover-reveal {
+    from { opacity: 0; transform: translateX(-18px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  .web-rays { stroke-dasharray: 1; animation: web-draw 1.5s ease-out both; }
+  .spider-drop { animation: spider-drop 1.25s .22s cubic-bezier(.2,.75,.45,1) both; }
+  .cover-type { animation: cover-reveal .6s .12s ease-out both; }
+  @media (prefers-reduced-motion: reduce) {
+    .web-rays, .spider-drop, .cover-type { animation: none; }
+  }
+</style>
 <defs>
   <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#91b8ef" opacity=".28"/></pattern>
   <linearGradient id="red" x2="1" y2="1"><stop stop-color="#ff465b"/><stop offset="1" stop-color="#b51438"/></linearGradient>
@@ -14,13 +36,19 @@
   <path fill="#0b1328" d="M0 239 36 239 36 220 65 220 65 270 99 270 99 231 141 231 141 247 171 247 171 217 200 217 200 262 234 262 234 237 270 237 270 256 308 256 308 220 343 220 343 246 393 246 393 225 426 225 426 261 471 261 471 233 512 233 512 255 580 255 580 316H0Z"/>
   <path d="M668 0 545 316" stroke="#060a15" stroke-width="12"/>
   <g transform="translate(764 156)" fill="none" stroke="#fff2e9" stroke-width="2" opacity=".53"><polygon points="29,0 25,14 15,25 0,29 -14,25 -25,14 -29,0 -25,-14 -15,-25 0,-29 15,-25 25,-15"/><polygon points="49,0 42,24 25,42 0,49 -24,42 -42,24 -49,0 -42,-24 -25,-42 0,-49 25,-42 42,-25"/><polygon points="71,0 61,35 36,61 0,71 -35,61 -61,35 -71,0 -61,-35 -36,-61 0,-71 36,-61 61,-36"/><polygon points="95,0 82,47 48,82 0,95 -47,82 -82,47 -95,0 -82,-47 -48,-82 0,-95 48,-82 82,-48"/><polygon points="121,0 105,60 61,105 0,121 -60,105 -105,60 -121,0 -105,-60 -61,-105 0,-121 61,-105 105,-61"/><polygon points="150,0 130,75 75,130 0,150 -75,130 -130,75 -150,0 -130,-75 -75,-130 0,-150 75,-130 130,-75"/><path d="M0 0 165,0"/><path d="M0 0 143,82"/><path d="M0 0 83,143"/><path d="M0 0 0,165"/><path d="M0 0 -82,143"/><path d="M0 0 -143,82"/><path d="M0 0 -165,0"/><path d="M0 0 -143,-82"/><path d="M0 0 -83,-143"/><path d="M0 0 0,-165"/><path d="M0 0 83,-143"/><path d="M0 0 143,-83"/></g>
+  <g transform="translate(764 156)" fill="none" stroke="#fff2e9" stroke-width="2.3">
+    <path class="web-rays" pathLength="1" d="M0 0V-150 M0 0 130 75 M0 0-130 75"/>
+  </g>
+  <g class="spider-drop">
+  <path d="M764-180V119" stroke="#fff2e9" stroke-width="2" opacity=".85"/>
   <g transform="translate(764 155)" fill="none" stroke-linejoin="round">
     <path id="legs" d="M-9-10-37-36-30-72M9-10 37-36 30-72M-13-1-56-17-71-41M13-1 56-17 71-41M-13 10-57 23-72 51M13 10 57 23 72 51M-9 20-40 48-33 76M9 20 40 48 33 76" stroke="#080b16" stroke-width="11"/>
     <path d="M0-37 15-16 12-5 21 11 14 34 0 44-14 34-21 11-12-5-15-16Z" fill="#080b16" stroke="#fff2e9" stroke-width="3"/>
   </g>
-  <g font-family="Arial Black, Arial, sans-serif" font-weight="900">
+  </g>
+  <g class="cover-type" font-family="Arial Black, Arial, sans-serif" font-weight="900">
     <path d="M47 47h279l-9 30H39Z" fill="#ff465b" stroke="#060a15" stroke-width="3"/>
-    <text x="56" y="69" font-size="17" letter-spacing="2" fill="#080b16">ENGINEERING PORTFOLIO</text>
+    <text x="56" y="69" font-size="17" letter-spacing="2" fill="#080b16">THE ENGINEERING WEB</text>
     <g transform="translate(41 160) skewX(-8)">
       <text x="4" y="6" font-size="78" letter-spacing="-2" fill="#ff465b" stroke="#060a15" stroke-width="5" paint-order="stroke">VIJAY GADRE</text>
       <text font-size="78" letter-spacing="-2" fill="#fff2e9" stroke="#060a15" stroke-width="5" paint-order="stroke">VIJAY GADRE</text>
