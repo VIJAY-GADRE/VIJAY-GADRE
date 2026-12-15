@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/portfolio-banner.svg" alt="Vijay Gadre — Applied AI and Data Science" width="960">
+  <img src="./assets/portfolio-banner.svg" alt="Vijay Gadre — Data and AI Engineer, with a red and blue spider-web comic banner" width="960">
 </p>
 
 <p align="center">
@@ -10,16 +10,28 @@
   <kbd><a href="https://github.com/VIJAY-GADRE?tab=repositories">Repositories ↗</a></kbd>
 </p>
 
-## <kbd>01</kbd> &nbsp; Profile
+## <kbd>01</kbd> &nbsp; Origin story
 
-I build AI and data workflows for finance and enterprise use cases. My work spans financial document extraction, retrieval-augmented generation, and agent workflows, with an emphasis on evaluating outputs against the tasks they need to perform.
+I’m a Data & AI Engineer in Pune with 4+ years of experience building enterprise AI applications, retrieval systems, and cloud data services. I work on financial document intelligence, multi-agent workflows, and the evaluation and tracing that help teams understand how those systems behave.
 
-| | |
+### From the field
+
+- **Document intelligence** · Fine-tuned LLaMA-3-8B with LoRA/PEFT on 100K+ enterprise documents for financial information and P&L extraction.
+- **Multi-agent workflows** · Built systems with LangGraph, LangChain, and Google ADK for workflows across 20+ countries.
+- **Cloud data services** · Built Python and FastAPI integrations processing 1 GB+ of financial data daily across AWS, GCP, Azure, and Snowflake.
+
+<details>
+<summary><strong>Tools of the trade</strong></summary>
+
+| Focus | Tools and techniques |
 | :--- | :--- |
-| **Applied AI** | `LangGraph` · `RAG` · `LLM evaluation` |
-| **Data & ML** | `Python` · `SQL` · `pandas` · `scikit-learn` · `TensorFlow` |
+| **Agents & retrieval** | LangGraph, LangChain, Google ADK, RAG, embeddings, vector search |
+| **Evaluation & tracing** | LangSmith, MLflow, groundedness, human-in-the-loop review |
+| **Cloud & data** | Python, SQL, FastAPI, AWS Bedrock, Vertex AI, BigQuery, Snowflake, DuckDB |
 
-## <kbd>02</kbd> &nbsp; Featured builds
+</details>
+
+## <kbd>02</kbd> &nbsp; Public projects
 
 <table>
   <tr>
