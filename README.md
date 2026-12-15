@@ -74,7 +74,41 @@ A logistic regression project that covers data preprocessing and loan classifica
 
 </details>
 
-## <kbd>03</kbd> &nbsp; Field notes
+## <kbd>03</kbd> &nbsp; Experience
+
+<details open>
+<summary><strong>Cloud Data Analyst · Jefferies India Services</strong> | Oct 2026–Present</summary>
+
+- Built Python and FastAPI integrations across AWS, GCP, Azure, and Snowflake that process 1 GB+ of financial data per day across 70+ cloud accounts.
+- Cut the time for financial data to become available from two days to 10 minutes. Built SQL transformations with S3, DuckDB, and Snowflake.
+
+</details>
+
+<details>
+<summary><strong>GenAI Engineer, Data &amp; Analytics · Metro Global Solutions Center</strong> | Oct 2025–Sep 2026</summary>
+
+- Fine-tuned LLaMA-3-8B with LoRA/PEFT on 100K+ enterprise documents for financial and P&amp;L extraction.
+- Built multi-agent workflows with LangGraph, LangChain, and Google ADK across 20+ countries. Built semantic retrieval with Vertex AI and evaluated LLM outputs with LangSmith and MLflow.
+
+</details>
+
+<details>
+<summary><strong>Business Intelligence Developer · Metro Global Solutions Center</strong> | Aug 2024–Sep 2025</summary>
+
+- Built Python, SQL, and BigQuery pipelines for finance and procurement reporting across 25 countries.
+- Developed reusable data models and validation workflows, including data quality and compliance monitoring for 250K+ assets.
+
+</details>
+
+<details>
+<summary><strong>Data Scientist &amp; GenAI Consultant · iMocha.io</strong> | Jul 2022–Jul 2024</summary>
+
+- Delivered 20+ AI and ML solutions covering model development, validation, and deployment.
+- Built predictive ML pipelines and BERT-based NLP applications, and deployed models through Flask APIs, Docker, and Git-based CI/CD.
+
+</details>
+
+## <kbd>04</kbd> &nbsp; Field notes
 
 Practical introductions to Python and machine learning.
 
