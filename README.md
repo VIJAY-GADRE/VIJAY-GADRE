@@ -1,34 +1,56 @@
-<h1 align="center">Vijay Gadre</h1>
-
-<p align="center"><strong>Applied AI · Data Science · Machine Learning</strong></p>
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/vijay-gadre/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://vijaygadre.medium.com">Medium</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/VIJAY-GADRE?tab=repositories">Repositories</a>
+  <img src="./assets/portfolio-banner.svg" alt="Vijay Gadre — Applied AI and Data Science" width="960">
 </p>
 
-I build AI and data workflows for finance and enterprise use cases. My work spans financial document extraction, retrieval-augmented generation (RAG), and agent workflows, with an emphasis on evaluating model outputs against the tasks they need to perform.
+<p align="center">
+  <kbd><a href="https://www.linkedin.com/in/vijay-gadre/">LinkedIn ↗</a></kbd>
+  &nbsp;
+  <kbd><a href="https://vijaygadre.medium.com">Medium ↗</a></kbd>
+  &nbsp;
+  <kbd><a href="https://github.com/VIJAY-GADRE?tab=repositories">Repositories ↗</a></kbd>
+</p>
 
-## Selected projects
+## <kbd>01</kbd> &nbsp; Profile
 
-| Project | What it explores |
+I build AI and data workflows for finance and enterprise use cases. My work spans financial document extraction, retrieval-augmented generation, and agent workflows, with an emphasis on evaluating outputs against the tasks they need to perform.
+
+| | |
 | :--- | :--- |
-| [ChatVibe](https://github.com/VIJAY-GADRE/ChatVibe-Exploring-Sentiments-in-WhatsApp-Chats) | Sentiment analysis of WhatsApp conversations. |
-| [Waste Classification](https://github.com/VIJAY-GADRE/Waste_Classification_using_ResNet152) | Image classification for waste sorting using ResNet-152. |
-| [Customer Personality Analysis](https://github.com/VIJAY-GADRE/Customer_Personality_Analysis) | Customer segmentation based on income and spending patterns. |
-| [Bank Loan Prediction](https://github.com/VIJAY-GADRE/Bank_Loan_Prediction) | Loan classification with data preprocessing and logistic regression. |
+| **Applied AI** | `LangGraph` · `RAG` · `LLM evaluation` |
+| **Data & ML** | `Python` · `SQL` · `pandas` · `scikit-learn` · `TensorFlow` |
 
-## Tools I work with
+## <kbd>02</kbd> &nbsp; Featured builds
 
-**Applied AI** · LangGraph, RAG, LLM evaluation  
-**Data & ML** · Python, SQL, pandas, scikit-learn, TensorFlow
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><strong>NATURAL LANGUAGE PROCESSING</strong></sub><br>
+      <strong><a href="https://github.com/VIJAY-GADRE/ChatVibe-Exploring-Sentiments-in-WhatsApp-Chats">ChatVibe ↗</a></strong><br>
+      Sentiment analysis of WhatsApp conversations.
+    </td>
+    <td width="50%" valign="top">
+      <sub><strong>COMPUTER VISION</strong></sub><br>
+      <strong><a href="https://github.com/VIJAY-GADRE/Waste_Classification_using_ResNet152">Waste Classification ↗</a></strong><br>
+      Image classification for waste sorting with ResNet-152.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><strong>UNSUPERVISED LEARNING</strong></sub><br>
+      <strong><a href="https://github.com/VIJAY-GADRE/Customer_Personality_Analysis">Customer Personality Analysis ↗</a></strong><br>
+      Customer segments based on income and spending patterns.
+    </td>
+    <td width="50%" valign="top">
+      <sub><strong>PREDICTIVE MODELING</strong></sub><br>
+      <strong><a href="https://github.com/VIJAY-GADRE/Bank_Loan_Prediction">Bank Loan Prediction ↗</a></strong><br>
+      Loan classification with logistic regression.
+    </td>
+  </tr>
+</table>
 
-## Writing
+## <kbd>03</kbd> &nbsp; Field notes
 
-I write practical introductions to Python and machine learning.
+Practical introductions to Python and machine learning.
 
 <!-- BLOG-POST-LIST:START -->
 - [Simple Linear Regression Using Python](https://python.plainenglish.io/simple-linear-regression-bd4348e1ee62)
